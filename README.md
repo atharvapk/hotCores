@@ -1,4 +1,4 @@
-# HotCores
+# hotCores
 
 Most introductions to self-attention and cross-attention stay inside NLP—sequences of words attending to earlier words. As a mechanical engineer working toward spatial intelligence and physics modeling, I wanted to test those same mechanisms on a problem I already have physical intuition for: steady-state heat transfer.
 
