@@ -1,7 +1,5 @@
 # hotCores
 
-Most introductions to self-attention and cross-attention stay inside NLP—sequences of words attending to earlier words. As a mechanical engineer working toward spatial intelligence and physics modeling, I wanted to test those same mechanisms on a problem I already have physical intuition for: steady-state heat transfer.
-
 **HotCores** is a 2.5D multi-core thermal surrogate written in pure JAX and Optax, paired with a cell-centered finite-volume solver in SciPy. Instead of rasterizing a plate onto a fixed pixel grid for a CNN, the model takes an unordered set of physical objects (heat-generating cores and an insulating cap), couples them with self-attention, and evaluates the continuous temperature field $T(x, y)$ at arbitrary query coordinates with cross-attention.
 
 ---
