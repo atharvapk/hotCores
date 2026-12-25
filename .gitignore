@@ -1,0 +1,15 @@
+# Python / uv
+.venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Generated data, checkpoints & local scratch
+data/
+checkpoints/
+*.npz
+*.pkl
+
+# macOS
+.DS_Store
