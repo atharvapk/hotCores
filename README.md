@@ -1,6 +1,6 @@
 # hotCores
 
-***ATTENTION!*** Pun intended. I have a summarized writeup here: [https://atharvapk.com/readings/lab-notebook/attention-in-2-5d](url). It's shorter than this, and written freely by hand. The stuff here gets into the nitty gritty, but kind of detracts from my "learning experience." I'm sure that's what you'd rather read about!!
+***ATTENTION!*** Pun intended. I have a summarized writeup here: [lab memo on my website](https://atharvapk.com/readings/lab-notebook/attention-in-2-5d). It's shorter than this, and written freely by hand. The stuff here gets into the nitty gritty, but kind of detracts from my "learning experience." I'm sure that's what you'd rather read about!!
 
 HotCores is a 2.5D multi-core thermal surrogate written in pure JAX and Optax, paired with a cell-centered finite-volume solver in SciPy. Instead of rasterizing a plate onto a fixed pixel grid for a CNN, the model takes an unordered set of physical objects (heat-generating cores and an insulating cap), couples them with self-attention, and evaluates the continuous temperature field $T(x, y)$ at arbitrary query coordinates with cross-attention.
 
